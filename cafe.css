@@ -1,0 +1,47 @@
+.cafe{
+    background-image:linear-gradient(to right,rgb(87, 41, 6),rgb(150, 82, 82));
+}
+
+.yellow{
+    color:yellow;
+}
+
+#pic{ background-image:url("https://imgs.search.brave.com/e1vdxVqg-wtWM4Tcx63RjxMY5SgL42IIFigPCChW6Pw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjUv/MzU5Lzc0My9zbWFs/bC9zdG9jay1vZi1w/cm9mZXNzaW9uYWwt/Y2F0YWxvZy1pbWFn/ZS13aXRoLWZ1bGwt/ZGluaW5nLXJvb20t/dGFibGVncmFwaHkt/Z2VuZXJhdGl2ZS1h/aS1waG90by5qcGc");
+   
+}
+table{color:rgb(0,0,0);
+background-color:rgb(255,255,255);}
+.white{ color:white;}
+
+#box2{
+    background-color:rgb(228, 202, 130);
+    color:rbg(87,41,6);
+}
+
+h2,label{
+    text-align:center;
+    color:rgb(150, 82, 82)
+}
+.center{
+    text-align:center;
+}
+
+.bg{
+    background-image:url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzdGF1cmFudCUyMDRrfGVufDB8fDB8fHwwhttps://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjhttps://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmVzdGF1cmFudCUyMDRrfGVufDB8fDB8fHwwA3fDB8MHxzZWFyY2h8Mnx8cmVzdGF1cmFudCUyMDRrfGVufDB8fDB8fHww");
+    background-size:cover;
+    background-repeat:no-repeat;
+}
+#wheat{
+    background-image:linear-gradient(to right,rgb(236, 219, 145),rgb(255,255,255),rgb(236, 219, 145))
+}
+#time{
+    background-image:linear-gradient(to right,rgb(230, 214, 214),rgb(71, 64, 75))
+}
+#reservation{
+    background-color:rgb(255,255,255);
+}
+legend{ 
+    font-size:40px;
+    color:red;
+    font-weight:900;
+}
